@@ -5,7 +5,7 @@ voix est transcrite sur votre Mac.
 
 **Il vous faut** un Mac avec une puce Apple (M1 ou plus récent) et macOS 14 ou plus récent.
 
-- **Télécharger** : [dernière version](https://github.com/Naosou-3355/ouispr-official/releases/latest)
+- **Télécharger la dernière version** : [Ouispr 0.3.0 (bêta)](https://github.com/Naosou-3355/ouispr-official/releases/tag/v0.3.0)
 - **Installer, mettre à jour, désinstaller** : [guide](INSTALLATION.md)
 
 App partagée en famille, non vérifiée par Apple : macOS bloque la première ouverture, le guide explique quoi faire.
