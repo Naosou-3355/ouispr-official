@@ -17,13 +17,14 @@ Page officielle, la seule à utiliser : <https://github.com/Naosou-3355/ouispr-o
    - **macOS 15 ou plus récent** : Réglages Système › Confidentialité et sécurité, tout en bas › **Ouvrir quand même**,
      puis le mot de passe d'un compte administrateur du Mac. Le bouton reste affiché environ une heure après l'essai d'ouverture.
    - **macOS 14** : dans Applications, clic droit sur Ouispr › **Ouvrir** › **Ouvrir**.
-5. Suivez la prise en main : elle demande le micro, la surveillance de l'entrée et l'accessibilité, une par une.
-6. Éjectez le disque « Ouispr » et supprimez le fichier téléchargé.
+5. Laissez-vous guider : Ouispr demande le micro, vous fait essayer, puis ouvre les réglages au bon endroit pour marcher
+   dans vos autres apps. Vous pouvez répondre à voix haute.
+6. À la fin, Ouispr propose de supprimer le fichier téléchargé. Sinon, éjectez le disque « Ouispr » et mettez-le à la corbeille.
 
 N'ouvrez que le fichier venu de la page officielle. Ne désactivez jamais la sécurité de votre Mac et ne tapez aucune
 commande dans le Terminal : Ouispr n'en a pas besoin. Si quelqu'un vous le demande, ce n'est pas nous.
 
-La première dictée télécharge le modèle de reconnaissance (environ 630 Mo) : comptez quelques minutes, une seule fois.
+Ouispr vous propose de télécharger son modèle de reconnaissance (environ 630 Mo) : comptez quelques minutes, une seule fois.
 
 ## Mettre à jour
 
@@ -41,6 +42,8 @@ Vos réglages, votre historique et le modèle sont conservés.
 ## Vie privée
 
 - Votre voix est transcrite sur votre Mac.
+- Version bêta : un journal garde les étapes et les durées de la prise en main et des premières dictées, jamais ce que vous
+  dites. Il reste sur votre Mac. Pour nous l'envoyer : Dépannage › Outils › **Journal de la bêta**.
 - Une fois par jour, Ouispr demande à GitHub le numéro de la dernière version. GitHub voit alors l'adresse Internet de
   votre Mac, comme tout site visité, jamais vos dictées. Pour l'arrêter : Réglages d'Ouispr › Général ›
   **Signaler les nouvelles versions**.
@@ -54,7 +57,7 @@ Vos réglages, votre historique et le modèle sont conservés.
 | Le Finder dit qu'Ouispr est utilisé | Quittez Ouispr, puis recommencez |
 | « Deux copies d'Ouispr sur ce Mac » | Cliquez sur **Montrer**, quittez Ouispr, mettez l'ancienne copie à la corbeille |
 | « Ouispr est ouvert depuis le fichier téléchargé » | Quittez Ouispr, glissez-le dans Applications, ouvrez-le depuis ce dossier |
-| Fn ne fait rien après une mise à jour | Fenêtre d'Ouispr : suivez l'autorisation demandée, puis relancez. Si Ouispr est déjà coché : Réglages Système › Confidentialité et sécurité › Surveillance de l'entrée, puis Accessibilité : retirez Ouispr avec **–**, rajoutez-le avec **+**, relancez |
+| Fn ne fait rien après une mise à jour | Fenêtre d'Ouispr : suivez l'autorisation demandée, puis relancez. Si Ouispr est déjà coché : Réglages Système › Confidentialité et sécurité › Surveillance de l'entrée, puis « Contrôle de l'appareil et accès aux données » (« Accessibilité » avant macOS 27) : dans chacune, retirez Ouispr avec **–**, rajoutez-le avec **+**, relancez |
 
 ## Désinstaller
 
